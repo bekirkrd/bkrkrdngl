@@ -1,38 +1,39 @@
-👋 Hi, I'm Bekir!
-🤖 Artificial Intelligence & Machine Learning Student | Future AI Engineer
+👋 Hey, I'm Bekir!
+🤖 Artificial Intelligence Operator | AI Enthusiast
 
-I'm Bekir, a first-year Artificial Intelligence and Machine Learning student with a passion for technology, innovation, and building intelligent systems.
+I'm Bekir, a first-year Artificial Intelligence Operations student passionate about artificial intelligence, emerging technologies, and digital innovation.
 
-I'm at the beginning of my journey, but I believe that great things start with curiosity, consistency, and the courage to learn.
+I'm exploring the world of AI, learning how to operate intelligent systems, leverage AI tools, and transform creative ideas into practical solutions.
 
-🚀 I'm constantly exploring the world of AI, improving my programming skills, and turning ideas into real-world projects.
-
-🧠 What I'm Interested In
-🤖 Artificial Intelligence
-🧠 Machine Learning & Deep Learning
-🐍 Python Programming
-📊 Data Science
-💡 Problem Solving & Algorithm Design
-🚀 Building innovative projects
+🧠 Areas of Interest
+🤖 Artificial Intelligence & AI Tools
+⚙️ AI Operations
+🧩 Prompt Engineering
+🔗 AI Automation
+💻 Technology & Digital Solutions
+🚀 Exploring Emerging AI Technologies
 🌱 Currently Learning
-Python
-Machine Learning Fundamentals
-Data Structures & Algorithms
-AI Technologies
-🎯 My Vision
+AI Tools & Platforms
+Prompt Engineering
+AI-Based Workflows
+Automation Technologies
+Effective AI System Usage
+🎯 My Mission
 
-My goal is not just to use artificial intelligence, but to understand it, develop it, and contribute to shaping the future of technology.
+I believe the future belongs to those who know how to use artificial intelligence effectively.
 
-I'm here to learn, experiment, fail, improve, and build something meaningful.
+My goal is to become a skilled AI Operator who can combine human creativity with artificial intelligence to create smarter, faster, and more efficient solutions.
 
-This is just the beginning. The journey is long, and I'm ready for it. 🔥
+I'm just getting started. Every day is an opportunity to learn something new, experiment, and improve.
+
+I don't just follow the future of AI. I learn how to operate it. ⚡
 
 🤝 Let's Connect!
 
-I'm always open to learning, collaborating, sharing ideas, and connecting with people passionate about technology.
+Always open to new ideas, collaborations, and connections with people interested in AI and technology.
 
-⭐ Feel free to explore my repositories and follow my journey!
+⭐ Explore my repositories and follow my journey!
 
-"Dream big. Learn constantly. Build relentlessly." 🚀
+"Think smarter. Operate better. Create the future."
 
 — Bekir
